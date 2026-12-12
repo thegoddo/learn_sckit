@@ -1,0 +1,22 @@
+# Virtual environment (recreate with the setup steps in README.md)
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Models saved while working through the notebooks
+*.keras
+*.h5
+*.joblib
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
